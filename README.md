@@ -28,6 +28,7 @@ ______________________________________________________________________
     - [Replacements](#replacements)
       - [Themes](#themes)
       - [Libraries](#libraries)
+- [Requirements](#requirements)
 - [Installation](#installation)
   - [Bare Metal](#bare-metal)
     - [Step 1: Install the App](#step-1-install-the-app)
@@ -133,6 +134,23 @@ from local static files:
 - Yeti
 - Zephyr
 -->
+
+<!-- requirements:generated:start -->
+
+## Requirements<a name="requirements"></a>
+
+> [!NOTE]
+>
+> All requirements except Python are installed or updated automatically if needed.
+>
+> If the required Alliance Auth version is higher than your installed version, update Alliance Auth manually first to prevent issues.
+
+| Requirement                                             | Version constraint |
+| ------------------------------------------------------- | ------------------ |
+| Python                                                  | `>=3.11,<3.15`     |
+| [Alliance Auth](https://pypi.org/project/allianceauth/) | `>=5.6,<6`         |
+
+<!-- requirements:generated:end -->
 
 ## Installation<a name="installation"></a>
 
