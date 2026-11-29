@@ -43,6 +43,10 @@ ______________________________________________________________________
   - [Bare Metal](#bare-metal-1)
   - [Docker](#docker-1)
 - [Migrating From Previous Versions (v0.7.x and below)](#migrating-from-previous-versions-v07x-and-below)
+- [Changelog](#changelog)
+  - [1.0.0 - 2026-10-29](#100---2026-10-29)
+    - [Added](#added)
+    - [Changed](#changed)
 - [Contributing](#contributing)
 - [Credits](#credits)
 
@@ -282,6 +286,30 @@ the install section to be added to your `local.py` file.
 Once done and you've cleaned up your `local.py` file, you can add the new
 implementation as described in the
 "[Step 2: Configure](https://github.com/ppfeufer/aa-gdpr#step-2-configure)" section above.
+
+<!-- changelog:generated:start -->
+
+## Changelog<a name="changelog"></a>
+
+### [1.0.0](https://github.com/ppfeufer/aa-gdpr/compare/v0.7.1...v1.0.0) - 2026-10-29<a name="100---2026-10-29"></a>
+
+> [!IMPORTANT]
+>
+> This is a full rework of the app. If you have been running this app until now,
+> please ensure to remove the old implementation in your `local.py` and replace it
+> with the new one. (See the [README](https://github.com/ppfeufer/aa-gdpr#installation) for details.)
+
+#### Added<a name="added"></a>
+
+- Short migration guide for users of previous versions of the app to the README
+
+#### Changed<a name="changed"></a>
+
+- Full rework of the AA-GDPR staticfiles to match AA v5.6.0 and newer
+
+See the [full changelog](https://github.com/ppfeufer/aa-gdpr/blob/master/CHANGELOG.md).
+
+<!-- changelog:generated:end -->
 
 ## Contributing<a name="contributing"></a>
 
