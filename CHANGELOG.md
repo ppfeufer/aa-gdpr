@@ -48,6 +48,12 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [1.1.0] - 2026-12-07
+
+### Removed
+
+- Support for Python 3.11
+
 ## [1.0.0] - 2026-10-29
 
 > [!IMPORTANT]
@@ -218,6 +224,7 @@ Section Order:
 [0.7.0]: https://github.com/ppfeufer/aa-gdpr/compare/v0.6.2...v0.7.0 "v0.7.0"
 [0.7.1]: https://github.com/ppfeufer/aa-gdpr/compare/v0.7.0...v0.7.1 "v0.7.1"
 [1.0.0]: https://github.com/ppfeufer/aa-gdpr/compare/v0.7.1...v1.0.0 "v1.0.0"
-[in development]: https://github.com/ppfeufer/aa-gdpr/compare/v1.0.0...HEAD "In Development"
+[1.1.0]: https://github.com/ppfeufer/aa-gdpr/compare/v1.0.0...v1.1.0 "v1.1.0"
+[in development]: https://github.com/ppfeufer/aa-gdpr/compare/v1.1.0...HEAD "In Development"
 [keep a changelog]: http://keepachangelog.com/ "Keep a Changelog"
 [semantic versioning]: http://semver.org/ "Semantic Versioning"

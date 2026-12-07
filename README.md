@@ -44,9 +44,8 @@ ______________________________________________________________________
   - [Docker](#docker-1)
 - [Migrating From Previous Versions (v0.7.x and below)](#migrating-from-previous-versions-v07x-and-below)
 - [Changelog](#changelog)
-  - [1.0.0 - 2026-10-29](#100---2026-10-29)
-    - [Added](#added)
-    - [Changed](#changed)
+  - [1.1.0 - 2026-12-07](#110---2026-12-07)
+    - [Removed](#removed)
 - [Contributing](#contributing)
 - [Credits](#credits)
 
@@ -151,7 +150,7 @@ from local static files:
 
 | Requirement                                             | Version constraint |
 | ------------------------------------------------------- | ------------------ |
-| Python                                                  | `>=3.11,<3.15`     |
+| Python                                                  | `>=3.12,<3.15`     |
 | [Alliance Auth](https://pypi.org/project/allianceauth/) | `>=5.6,<6`         |
 
 <!-- requirements:generated:end -->
@@ -165,7 +164,7 @@ from local static files:
 Install the app with your venv active
 
 ```shell
-pip install aa-gdpr==1.0.0
+pip install aa-gdpr==1.1.0
 ```
 
 #### Step 2: Update Your AA Settings<a name="step-2-update-your-aa-settings"></a>
@@ -199,7 +198,7 @@ And restart your supervisor.
 Add the following line to your `conf/requirements.txt` file
 
 ```
-aa-gdpr==1.0.0
+aa-gdpr==1.1.0
 ```
 
 #### Step 2: Update Your AA Settings<a name="step-2-update-your-aa-settings-1"></a>
@@ -243,7 +242,7 @@ To update your existing installation of AA-GDPR, first enable your virtual envir
 (venv) of your Alliance Auth installation.
 
 ```shell
-pip install aa-gdpr==1.0.0
+pip install aa-gdpr==1.1.0
 
 python manage.py collectstatic
 ```
@@ -255,7 +254,7 @@ Finally, restart your supervisor services for AA.
 To update your existing installation of AA-GDPR, first update your `conf/requirements.txt` file to the latest version of AA-GDPR.
 
 ```text
-aa-gdpr==1.0.0
+aa-gdpr==1.1.0
 ```
 
 Now rebuild your containers:
@@ -291,21 +290,11 @@ implementation as described in the
 
 ## Changelog<a name="changelog"></a>
 
-### [1.0.0](https://github.com/ppfeufer/aa-gdpr/compare/v0.7.1...v1.0.0) - 2026-10-29<a name="100---2026-10-29"></a>
+### [1.1.0](https://github.com/ppfeufer/aa-gdpr/compare/v1.0.0...v1.1.0) - 2026-12-07<a name="110---2026-12-07"></a>
 
-> [!IMPORTANT]
->
-> This is a full rework of the app. If you have been running this app until now,
-> please ensure to remove the old implementation in your `local.py` and replace it
-> with the new one. (See the [README](https://github.com/ppfeufer/aa-gdpr#installation) for details.)
+#### Removed<a name="removed"></a>
 
-#### Added<a name="added"></a>
-
-- Short migration guide for users of previous versions of the app to the README
-
-#### Changed<a name="changed"></a>
-
-- Full rework of the AA-GDPR staticfiles to match AA v5.6.0 and newer
+- Support for Python 3.11
 
 See the [full changelog](https://github.com/ppfeufer/aa-gdpr/blob/master/CHANGELOG.md).
 
