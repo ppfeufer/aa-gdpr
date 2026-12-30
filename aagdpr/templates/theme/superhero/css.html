@@ -1,5 +1,7 @@
-{% load sri %}
+{% load aagdpr static %}
 
 <!-- Start Bootswatch Theme Superhero CSS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/bootswatch/5.3.8/superhero/bootstrap.min.css" %}
+{% with bootswatch_superhero_css="aagdpr/ajax/libs/bootswatch/5.3.8/superhero/bootstrap.min.css" %}
+    <link href="{% static bootswatch_superhero_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_superhero_css %}>
+{% endwith %}
 <!-- End Bootswatch Theme Superhero CSS from AA-GDPR -->

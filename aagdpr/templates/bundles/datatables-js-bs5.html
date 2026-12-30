@@ -1,9 +1,13 @@
-{% load sri %}
+{% load aagdpr static %}
 
 <!-- Start Datatables JS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/datatables.net/1.13.7/jquery.dataTables.min.js" %}
+{% with datatables_js="aagdpr/ajax/libs/datatables.net/1.13.7/jquery.dataTables.min.js" %}
+    <script src="{% static datatables_js %}"{% aagdpr_sri datatables_js %}></script>
+{% endwith %}
 <!-- End Datatables JS from AA-GDPR -->
 
 <!-- Start Datatables Bootstrap5 JS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/datatables.net-bs5/1.13.7/dataTables.bootstrap5.min.js" %}
+{% with datatables_bs5_js="aagdpr/ajax/libs/datatables.net-bs5/1.13.7/dataTables.bootstrap5.min.js" %}
+    <script src="{% static datatables_bs5_js %}"{% aagdpr_sri datatables_bs5_js %}></script>
+{% endwith %}
 <!-- End Datatables Bootstrap5 JS from AA-GDPR -->
