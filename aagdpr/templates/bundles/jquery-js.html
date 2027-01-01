@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start jQuery JS from AA-GDPR -->
 {% with jquery_js="aagdpr/ajax/libs/jquery/3.7.1/jquery.min.js" %}
-    <script src="{% static jquery_js %}"{% aagdpr_sri jquery_js %}></script>
+    <script src="{% static jquery_js %}"{% aa_sri jquery_js %}></script>
 {% endwith %}
 <!-- End jQuery JS from AA-GDPR -->

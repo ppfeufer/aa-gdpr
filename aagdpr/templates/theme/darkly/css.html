@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Darkly CSS from AA-GDPR -->
 {% with bootswatch_darkly_css="aagdpr/ajax/libs/bootswatch/5.3.8/darkly/bootstrap.min.css" %}
-    <link href="{% static bootswatch_darkly_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_darkly_css %}>
+    <link href="{% static bootswatch_darkly_css %}" rel="stylesheet"{% aa_sri bootswatch_darkly_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Darkly CSS from AA-GDPR -->

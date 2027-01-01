@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Cerulean CSS from AA-GDPR -->
 {% with bootswatch_cerulean_css="aagdpr/ajax/libs/bootswatch/5.3.8/cerulean/bootstrap.min.css" %}
-    <link href="{% static bootswatch_cerulean_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_cerulean_css %}>
+    <link href="{% static bootswatch_cerulean_css %}" rel="stylesheet"{% aa_sri bootswatch_cerulean_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Cerulean CSS from AA-GDPR -->

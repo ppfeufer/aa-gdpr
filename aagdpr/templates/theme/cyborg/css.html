@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Cyborg CSS from AA-GDPR -->
 {% with bootswatch_cyborg_css="aagdpr/ajax/libs/bootswatch/5.3.8/cyborg/bootstrap.min.css" %}
-    <link href="{% static bootswatch_cyborg_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_cyborg_css %}>
+    <link href="{% static bootswatch_cyborg_css %}" rel="stylesheet"{% aa_sri bootswatch_cyborg_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Cyborg CSS from AA-GDPR -->

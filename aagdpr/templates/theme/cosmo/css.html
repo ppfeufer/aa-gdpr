@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Cosmo CSS from AA-GDPR -->
 {% with bootswatch_cosmo_css="aagdpr/ajax/libs/bootswatch/5.3.8/cosmo/bootstrap.min.css" %}
-    <link href="{% static bootswatch_cosmo_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_cosmo_css %}>
+    <link href="{% static bootswatch_cosmo_css %}" rel="stylesheet"{% aa_sri bootswatch_cosmo_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Cosmo CSS from AA-GDPR -->

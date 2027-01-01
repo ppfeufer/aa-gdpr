@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Chart.js JS from AA-GDPR -->
 {% with chart_js="aagdpr/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" %}
-    <script src="{% static chart_js %}"{% aagdpr_sri chart_js %}></script>
+    <script src="{% static chart_js %}"{% aa_sri chart_js %}></script>
 {% endwith %}
 <!-- End Chart.js JS from AA-GDPR -->

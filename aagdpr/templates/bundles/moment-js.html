@@ -1,8 +1,8 @@
-{% load aa_i18n aagdpr static %}
+{% load aa_i18n aa_sri static %}
 
 <!-- Start Moment.js from AA-GDPR -->
 {% with moment_js="aagdpr/ajax/libs/moment.js/2.30.1/moment.min.js" %}
-    <script src="{% static moment_js %}"{% aagdpr_sri moment_js %}></script>
+    <script src="{% static moment_js %}"{% aa_sri moment_js %}></script>
 {% endwith %}
 
 {% if locale and LANGUAGE_CODE != 'en' %}

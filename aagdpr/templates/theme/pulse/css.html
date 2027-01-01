@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Pulse CSS from AA-GDPR -->
 {% with bootswatch_pulse_css="aagdpr/ajax/libs/bootswatch/5.3.8/pulse/bootstrap.min.css" %}
-    <link href="{% static bootswatch_pulse_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_pulse_css %}>
+    <link href="{% static bootswatch_pulse_css %}" rel="stylesheet"{% aa_sri bootswatch_pulse_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Pulse CSS from AA-GDPR -->

@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Datatables Bootstrap5 CSS from AA-GDPR -->
 {% with datatables_bs5_css="aagdpr/ajax/libs/datatables.net-bs5/1.13.7/dataTables.bootstrap5.min.css" %}
-    <link rel="stylesheet" href="{% static datatables_bs5_css %}"{% aagdpr_sri datatables_bs5_css %}>
+    <link rel="stylesheet" href="{% static datatables_bs5_css %}"{% aa_sri datatables_bs5_css %}>
 {% endwith %}
 <!-- End Datatables Bootstrap5 CSS from AA-GDPR -->

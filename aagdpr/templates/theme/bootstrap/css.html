@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootstrap CSS from AA-GDPR -->
 {% with bootstrap_css="aagdpr/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" %}
-    <link href="{% static bootstrap_css %}" rel="stylesheet"{% aagdpr_sri bootstrap_css %}>
+    <link href="{% static bootstrap_css %}" rel="stylesheet"{% aa_sri bootstrap_css %}>
 {% endwith %}
 <!-- End Bootstrap CSS from AA-GDPR -->

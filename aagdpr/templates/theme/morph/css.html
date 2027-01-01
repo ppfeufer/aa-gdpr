@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Morph CSS from AA-GDPR -->
 {% with bootswatch_morph_css="aagdpr/ajax/libs/bootswatch/5.3.8/morph/bootstrap.min.css" %}
-    <link href="{% static bootswatch_morph_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_morph_css %}>
+    <link href="{% static bootswatch_morph_css %}" rel="stylesheet"{% aa_sri bootswatch_morph_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Morph CSS from AA-GDPR -->

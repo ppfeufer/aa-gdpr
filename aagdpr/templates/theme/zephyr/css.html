@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Zephyr CSS from AA-GDPR -->
 {% with bootswatch_zephyr_css="aagdpr/ajax/libs/bootswatch/5.3.8/zephyr/bootstrap.min.css" %}
-    <link href="{% static bootswatch_zephyr_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_zephyr_css %}>
+    <link href="{% static bootswatch_zephyr_css %}" rel="stylesheet"{% aa_sri bootswatch_zephyr_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Zephyr CSS from AA-GDPR -->

@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme United CSS from AA-GDPR -->
 {% with bootswatch_united_css="aagdpr/ajax/libs/bootswatch/5.3.8/united/bootstrap.min.css" %}
-    <link href="{% static bootswatch_united_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_united_css %}>
+    <link href="{% static bootswatch_united_css %}" rel="stylesheet"{% aa_sri bootswatch_united_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme United CSS from AA-GDPR -->

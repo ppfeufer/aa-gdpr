@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Spacelab CSS from AA-GDPR -->
 {% with bootswatch_spacelab_css="aagdpr/ajax/libs/bootswatch/5.3.8/spacelab/bootstrap.min.css" %}
-    <link href="{% static bootswatch_spacelab_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_spacelab_css %}>
+    <link href="{% static bootswatch_spacelab_css %}" rel="stylesheet"{% aa_sri bootswatch_spacelab_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Spacelab CSS from AA-GDPR -->

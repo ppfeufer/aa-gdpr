@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Clipboard.js JS from AA-GDPR -->
 {% with clipboard_js="aagdpr/ajax/libs/clipboard.js/2.0.11/clipboard.min.js" %}
-    <script src="{% static clipboard_js %}"{% aagdpr_sri clipboard_js %}></script>
+    <script src="{% static clipboard_js %}"{% aa_sri clipboard_js %}></script>
 {% endwith %}
 <!-- End Clipboard.js JS from AA-GDPR -->

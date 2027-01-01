@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start FontAwesome CSS from AA-GDPR -->
 {% with fontawesome_css="aagdpr/ajax/libs/font-awesome/6.6.0/css/all.min.css" %}
-    <link rel="stylesheet" href="{% static fontawesome_css %}"{% aagdpr_sri fontawesome_css %}>
+    <link rel="stylesheet" href="{% static fontawesome_css %}"{% aa_sri fontawesome_css %}>
 {% endwith %}
 <!-- End FontAwesome CSS from AA-GDPR -->

@@ -1,7 +1,7 @@
-{% load aagdpr static %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Flatly CSS from AA-GDPR -->
 {% with bootswatch_flatly_css="aagdpr/ajax/libs/bootswatch/5.3.8/flatly/bootstrap.min.css" %}
-    <link href="{% static bootswatch_flatly_css %}" rel="stylesheet"{% aagdpr_sri bootswatch_flatly_css %}>
+    <link href="{% static bootswatch_flatly_css %}" rel="stylesheet"{% aa_sri bootswatch_flatly_css %}>
 {% endwith %}
 <!-- End Bootswatch Theme Flatly CSS from AA-GDPR -->
