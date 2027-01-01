@@ -1,5 +1,7 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Quartz CSS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/bootswatch/5.3.8/quartz/bootstrap.min.css" %}
+{% with bootswatch_quartz_css="aagdpr/ajax/libs/bootswatch/5.3.8/quartz/bootstrap.min.css" %}
+    <link href="{% static bootswatch_quartz_css %}" rel="stylesheet"{% aa_sri bootswatch_quartz_css %}>
+{% endwith %}
 <!-- End Bootswatch Theme Quartz CSS from AA-GDPR -->

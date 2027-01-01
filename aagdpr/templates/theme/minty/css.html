@@ -1,5 +1,7 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Minty CSS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/bootswatch/5.3.8/minty/bootstrap.min.css" %}
+{% with bootswatch_minty_css="aagdpr/ajax/libs/bootswatch/5.3.8/minty/bootstrap.min.css" %}
+    <link href="{% static bootswatch_minty_css %}" rel="stylesheet"{% aa_sri bootswatch_minty_css %}>
+{% endwith %}
 <!-- End Bootswatch Theme Minty CSS from AA-GDPR -->

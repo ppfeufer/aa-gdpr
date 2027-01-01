@@ -1,5 +1,8 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start jQuery DateTimePicker CSS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/jquery-datetimepicker/2.5.20/jquery.datetimepicker.min.css" %}
+{% with jquery_datetimepicker_css="aagdpr/ajax/libs/jquery-datetimepicker/2.5.20/jquery.datetimepicker.min.css" %}
+    <link rel="stylesheet" href="{% static jquery_datetimepicker_css %}"{% aa_sri jquery_datetimepicker_css %}>
+{% endwith %}
+
 <!-- End jQuery DateTimePicker CSS from AA-GDPR -->

@@ -1,4 +1,6 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Lumen CSS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/bootswatch/5.3.8/lumen/bootstrap.min.css" %}
+{% with bootswatch_lumen_css="aagdpr/ajax/libs/bootswatch/5.3.8/lumen/bootstrap.min.css" %}
+    <link href="{% static bootswatch_lumen_css %}" rel="stylesheet"{% aa_sri bootswatch_lumen_css %}>
+{% endwith %}

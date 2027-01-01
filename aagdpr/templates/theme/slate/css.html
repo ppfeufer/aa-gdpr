@@ -1,5 +1,7 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Slate CSS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/bootswatch/5.3.8/slate/bootstrap.min.css" %}
+{% with bootswatch_slate_css="aagdpr/ajax/libs/bootswatch/5.3.8/slate/bootstrap.min.css" %}
+    <link href="{% static bootswatch_slate_css %}" rel="stylesheet"{% aa_sri bootswatch_slate_css %}>
+{% endwith %}
 <!-- End Bootswatch Theme Slate CSS from AA-GDPR -->

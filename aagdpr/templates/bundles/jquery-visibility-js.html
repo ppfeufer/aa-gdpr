@@ -1,5 +1,7 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start jQuery Visibility JS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/jquery-visibility/1.0.11/jquery-visibility.min.js" %}
+{% with jquery_visibility_js="aagdpr/ajax/libs/jquery-visibility/1.0.11/jquery-visibility.min.js" %}
+    <script src="{% static jquery_visibility_js %}"{% aa_sri jquery_visibility_js %}></script>
+{% endwith %}
 <!-- End jQuery Visibility JS from AA-GDPR -->

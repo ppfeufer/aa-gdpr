@@ -1,5 +1,7 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Sandstone CSS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/bootswatch/5.3.8/sandstone/bootstrap.min.css" %}
+{% with bootswatch_sandstone_css="aagdpr/ajax/libs/bootswatch/5.3.8/sandstone/bootstrap.min.css" %}
+    <link href="{% static bootswatch_sandstone_css %}" rel="stylesheet"{% aa_sri bootswatch_sandstone_css %}>
+{% endwith %}
 <!-- End Bootswatch Theme Sandstone CSS from AA-GDPR -->

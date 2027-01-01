@@ -1,5 +1,7 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start jQuery DateTimePicker JS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/jquery-datetimepicker/2.5.20/jquery.datetimepicker.full.min.js" %}
+{% with jquery_datetimepicker_js="aagdpr/ajax/libs/jquery-datetimepicker/2.5.20/jquery.datetimepicker.full.min.js" %}
+    <script src="{% static jquery_datetimepicker_js %}"{% aa_sri jquery_datetimepicker_js %}></script>
+{% endwith %}
 <!-- End jQuery DateTimePicker JS from AA-GDPR -->

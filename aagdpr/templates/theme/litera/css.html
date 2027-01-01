@@ -1,5 +1,7 @@
-{% load sri %}
+{% load aa_sri static %}
 
 <!-- Start Bootswatch Theme Litera CSS from AA-GDPR -->
-{% sri_static "aagdpr/ajax/libs/bootswatch/5.3.8/litera/bootstrap.min.css" %}
+{% with bootswatch_litera_css="aagdpr/ajax/libs/bootswatch/5.3.8/litera/bootstrap.min.css" %}
+    <link href="{% static bootswatch_litera_css %}" rel="stylesheet"{% aa_sri bootswatch_litera_css %}>
+{% endwith %}
 <!-- End Bootswatch Theme Litera CSS from AA-GDPR -->
